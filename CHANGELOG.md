@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2
+
+- Home Assistant 2026.12 / Custom Sidebar 18: the example `custom-sidebar-config.yaml` notes that Custom Sidebar 18 needs Home Assistant 2026.12 or later and is loaded as `/hacsfiles/custom-sidebar/custom-sidebar-plugin-public.js` in `frontend` → `extra_module_url`. An old entry with `custom-sidebar-plugin.js` gives a 404 and the Start menu sidebar loses its look (Start title with clock, hover colour, extra lines under the entries). Nothing in the theme or the modules had to change for 2026.12 or UIX 9.2.
+
 ## 1.6.1
 
 - Pickers in settings rows (Profile: Theme, Language, Time zone, number/date/time formats, first weekday): a single-line XP combo box, 230 px wide and right-aligned, with the ▼ button inside the sunken field. No second label inside the field and no × (the label is already on the left). Home Assistant 2026.11 rebuilt `ha-combo-box-item` without `md-list-item`, so the old height and padding variables no longer applied: the theme picker was 56 px high with the × on top of the arrow.
